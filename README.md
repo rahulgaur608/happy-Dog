@@ -54,6 +54,10 @@ A high-fidelity, responsive landing page for "Happy Dog Bites", a premium fresh 
     ```
     Open `http://localhost:5173` in your browser.
 
+## 📚 Documentation
+
+For a deep dive into the code architecture, design system tokens, and slider logic, please read our **[Detailed Technical Guide](docs/TECHNICAL_GUIDE.md)**.
+
 ## 🎨 Design System
 
 *   **Primary Color**: Coral/Orange (`#E7714E`)
